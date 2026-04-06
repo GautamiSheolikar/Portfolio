@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gautami Sheolikar — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Glegoo:wght@400;700&family=Give+You+Glory&family=Irish+Grover&family=Kode+Mono:wght@400;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+
+  <!-- ── NAVBAR ─────────────────────────────────────── -->
+  <header class="top-nav">
+    <div class="brand">Gautami</div>
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#projects">Projects</a>
+      <a href="#resume">Resume</a>
+      <a href="#about">About Me</a>
+      <div class="contact-dropdown">
+        <a href="#contact" class="contact-btn">Contact Me!</a>
+        <div class="contact-menu form-dropdown" id="contactDropdown">
+          <button type="button" class="close-btn" aria-label="Close modal">&times;</button>
+          <form class="contact-form" action="mailto:gpps.sheolikar@gmail.com?subject=Exciting%20Opportunity" method="POST" enctype="text/plain">
+            <div class="form-group name-group">
+              <label>Name</label>
+              <div class="name-inputs">
+                <input type="text" name="First Name" placeholder="Gautami" aria-label="First Name" required />
+                <input type="text" name="Last Name" placeholder="Sheolikar" aria-label="Last Name" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Phone number</label>
+              <div class="phone-input-wrap">
+                <select class="country-select" id="country-code" name="Country Code" aria-label="Country Code dropdown">
+                  <optgroup label="Popular">
+                    <option value="+91">🇮🇳 +91 (IN)</option>
+                    <option value="+1">🇺🇸 +1 (US)</option>
+                    <option value="+44">🇬🇧 +44 (UK)</option>
+                    <option value="+61">🇦🇺 +61 (AU)</option>
+                  </optgroup>
+                  <optgroup label="Global">
+                    <option value="+49">🇩🇪 +49 (DE)</option>
+                    <option value="+33">🇫🇷 +33 (FR)</option>
+                    <option value="+81">🇯🇵 +81 (JP)</option>
+                    <option value="+86">🇨🇳 +86 (CN)</option>
+                    <option value="+55">🇧🇷 +55 (BR)</option>
+                    <option value="+27">🇿🇦 +27 (ZA)</option>
+                    <option value="+52">🇲🇽 +52 (MX)</option>
+                    <option value="+39">🇮🇹 +39 (IT)</option>
+                    <option value="+34">🇪🇸 +34 (ES)</option>
+                    <option value="+971">🇦🇪 +971 (AE)</option>
+                    <option value="+65">🇸🇬 +65 (SG)</option>
+                    <option value="+64">🇳🇿 +64 (NZ)</option>
+                  </optgroup>
+                  <optgroup label="Other">
+                    <option value="">🌍 Other</option>
+                  </optgroup>
+                </select>
+                <span class="phone-divider">|</span>
+                <input type="tel" name="Phone Number" placeholder="Phone number" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label>About Me</label>
+              <textarea name="Message" placeholder="Tell us about yourself..." required></textarea>
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="submit-btn" aria-label="Submit Form">
+                Submit
+                <svg viewBox="0 0 9 14" width="9" height="14" class="chevron-right">
+                  <path d="M1.5 1.5L7 7L1.5 12.5" stroke="currentColor" stroke-width="2.5" fill="none"
+                    stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="page-content">
+
+    <!-- ── HERO ───────────────────────────────────────── -->
+    <div class="hero-wrapper" id="home">
+      <img class="decor-arrows" src="assets/hero-arrow.svg" alt="" aria-hidden="true" />
+      <div class="gs-circle-wrap">
+        <img class="gs-circle" src="assets/Logo.png" alt="GS initials logo sphere" width="320" height="320" />
+      </div>
+      <section class="panel hero" aria-label="Introduction">
+        <div class="hero-content">
+          <h1 class="hero-title" data-text="Aspiring Web Developer &amp; UI/UX Designer">Aspiring Web Developer &amp;
+            UI/UX Designer</h1>
+          <p class="hero-body">Blending creativity with code to build<br />meaningful digital experiences.</p>
+          <p class="name-script">Gautami Sheolikar</p>
+          <a class="btn-contact" href="#contact" aria-label="Go to contact section">Contact Me!</a>
+        </div>
+      </section>
+    </div>
+
+    <!-- ── PROJECTS ───────────────────────────────────── -->
+    <div class="section-wrapper" id="projects">
+      <section class="panel section-panel projects-panel" aria-label="Projects">
+        <img class="decor-arrows" src="assets/decor-arrows.svg" alt="" aria-hidden="true" />
+        <div class="section-head">
+          <h2 class="section-title"># Projects</h2>
+          <span class="section-line" role="separator"></span>
+        </div>
+        <div class="projects-scroll-area">
+          <div class="project-column">
+            <article class="project-card">
+              <img class="project-thumb" src="assets/project-noprocro.png" alt="No-ProCro game screenshot" />
+              <div class="project-meta">
+                <h3 class="project-title">Project 1: No-ProCro</h3>
+                <p class="project-tech">Tech Stack: HTML5 Canvas, CSS3, Vanilla JavaScript, GitHub Pages</p>
+                <div class="project-actions">
+                  <a href="https://gautamisheolikar.github.io/No-ProCro/" class="project-link"
+                    aria-label="View project link" target="_blank">Link</a>
+                  <button type="button" class="description-btn" data-target="desc-1"
+                    aria-label="View project description">Description</button>
+                </div>
+              </div>
+            </article>
+            <div id="desc-1" class="dropdown-overlay">
+              <button type="button" class="modal-close" aria-label="Close modal">&times;</button>
+              <h3 class="modal-title">Project 1: No-ProCro</h3>
+              <ul class="modal-list">
+                <li>Interactive browser-based game with gravity physics, collision detection, and level progression</li>
+                <li>Players dodge letters spelling "PROCRASTINATION" while collecting coins to unlock a front-end
+                  development learning journey (HTML, CSS, JavaScript chapters)</li>
+                <li>Features retro-inspired UI with custom CSS animations, glassmorphism effects, and 8-bit typography
+                </li>
+                <li>Deployed live on GitHub Pages with professional README documentation</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="project-column">
+            <article class="project-card">
+              <div class="project-thumb-placeholder"></div>
+              <div class="project-meta">
+                <h3 class="project-title">Project 2: CCRM</h3>
+                <p class="project-tech">Tech Stack: Java SE 17+, OOP, Streams API, NIO.2, Collections Framework</p>
+                <div class="project-actions">
+                  <a href="https://github.com/GautamiSheolikar/ccrm-java-project" class="project-link"
+                    aria-label="View project link" target="_blank">Link</a>
+                  <button type="button" class="description-btn" data-target="desc-2"
+                    aria-label="View project description">Description</button>
+                </div>
+              </div>
+            </article>
+            <div id="desc-2" class="dropdown-overlay">
+              <button type="button" class="modal-close" aria-label="Close modal">&times;</button>
+              <h3 class="modal-title">Project 2: CCRM</h3>
+              <ul class="modal-list">
+                <li>Console-based application to manage students, courses, enrollments, grades, and transcripts</li>
+                <li>Implemented OOP principles (Encapsulation, Inheritance, Polymorphism, Abstraction)</li>
+                <li>Applied design patterns: Singleton (configuration) and Builder (Course object)</li>
+                <li>Built data persistence using Java NIO.2 for CSV import/export and backup/restore</li>
+                <li>Used Streams API for filtering, GPA calculation, and report generation</li>
+                <li>Custom exceptions for business rule enforcement (duplicate enrollment, credit limits)</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="project-column">
+            <article class="project-card">
+              <div class="project-thumb-placeholder"></div>
+              <div class="project-meta">
+                <h3 class="project-title">Project 3: OSS</h3>
+                <p class="project-tech">Tech Stack: Linux (Ubuntu/WSL2), Bash, Shell Scripting, Git</p>
+                <div class="project-actions">
+                  <a href="https://github.com/GautamiSheolikar/oss-audit-24BCE11407" class="project-link"
+                    aria-label="View project link" target="_blank">Link</a>
+                  <button type="button" class="description-btn" data-target="desc-3"
+                    aria-label="View project description">Description</button>
+                </div>
+              </div>
+            </article>
+            <div id="desc-3" class="dropdown-overlay">
+              <button type="button" class="modal-close" aria-label="Close modal">&times;</button>
+              <h3 class="modal-title">Project 3: OSS</h3>
+              <ul class="modal-list">
+                <li>Conducted comprehensive open-source audit of Python (CPython) history, PSF license, ecosystem, and
+                  MATLAB comparison in a 16-page report</li>
+                <li>Developed five modular shell scripts: system identity report, FOSS package inspector,
+                  disk/permission auditor, log file analyzer, and interactive manifesto generator</li>
+                <li>Demonstrated Linux system administration skills: command substitution, conditional logic, loops,
+                  argument handling, and file validation</li>
+                <li>Wrote professional README with WSL2 setup instructions, expected outputs, and troubleshooting guide
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ── RESUME ─────────────────────────────────────── -->
+    <div class="section-wrapper" id="resume">
+      <img class="decor-arrows" src="assets/decor-arrows.svg" alt="" aria-hidden="true" />
+      <section class="panel section-panel resume-panel" aria-label="Resume">
+        <div class="section-head">
+          <h2 class="section-title"># Resume</h2>
+          <span class="section-line" role="separator"></span>
+        </div>
+        <div class="resume-preview-container">
+          <a class="resume-envelope" id="open-resume-btn" href="assets/Resume.pdf" target="_blank" aria-label="Open Resume PDF in new tab">
+            <!-- Paper sliding out -->
+            <div class="resume-paper">
+              <h3 class="resume-paper-name">Gautami Sheolikar</h3>
+              <p class="resume-paper-contact">+91 7987813752 &bull; gpps.sheolikar@gmail.com &bull; Bhopal, MP, India &bull; GitHub: GautamiSheolikar</p>
+              
+              <h4 class="resume-paper-sh">Summary</h4>
+              <p class="resume-paper-p">Second-year CSE student at VIT Bhopal, aspiring to become a Web Developer &amp; UI/UX Designer. Certified in Python, Java, and AI/ML, with hands-on experience in HTML, CSS, JavaScript, and Figma. Strong foundation in DSA, DBMS, and C++. Committed to building intuitive, user-centered digital experiences.</p>
+              <p class="resume-paper-p"><b>Tech Stack:</b> Python | Java | C++ | HTML/CSS/JS | Figma | DSA | DBMS</p>
+            </div>
+            
+            <!-- Folder Front Flap (pocket at the bottom dipping down in middle) -->
+            <div class="resume-flap-fg">
+              <svg width="100%" height="100%" viewBox="0 0 894 303" fill="none" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+                <!-- Using the flipped boolean polygon so the pocket sits at the bottom -->
+                <path d="M0 303 L894 303 L894 208 C548.5 336 352.8 330 0 208 Z" fill="#3D4042" stroke="rgba(255,255,255,0.05)"/>
+              </svg>
+              <span class="envelope-text">Open</span>
+            </div>
+          </a>
+        </div>
+      </section>
+    </div>
+          <!-- ── ABOUT ──────────────────────────────────────── -->
+          <div class="section-wrapper about-wrapper" id="about">
+            <section class="panel section-panel about-panel" aria-label="About Me">
+              <div class="section-head">
+                <h2 class="section-title"># About Me</h2>
+                <span class="section-line" role="separator"></span>
+              </div>
+              <div class="about-inner">
+                <div class="about-box" tabindex="0" aria-label="About me text">
+                  <p>I'm Gautami Sheolikar, an enthusiastic learner in the field of Web Development and UI/UX Design,
+                    currently in my 2nd year of Computer Science Engineering at VIT Bhopal. I specialize in building
+                    intuitive, user-centered digital experiences, from wireframes in Figma to fully responsive front-end
+                    code using HTML, CSS, and JavaScript. Whether it's designing a seamless user flow or bringing a
+                    layout to life, my focus is on creating websites that are not just functional but meaningful.</p>
+                  <p>I didn't plan to become a web developer. In fact, for most of my school years, my heart belonged to
+                    cricket and dance. In school, we had a compulsory period where every student had to pick a subject
+                    they liked. The problem? All the options were academic, nothing that excited me. So I chose the only
+                    non-traditional option available: Website Designing. That decision planted a seed that stayed in the
+                    back of my mind for years.</p>
+                  <p>Then COVID-19 happened. It forced me to pause cricket and dance, my two biggest passions. But in
+                    that silence, I felt a strong need to express myself, to find a way to connect with people, and to
+                    speak my mind. After a lot of thinking, I remembered a website I had created in school using Wix
+                    just for fun. That memory sparked something in me.</p>
+                  <p>I started writing and exploring my options. I named that site Sanaria, a name inspired by my own.
+                    It became my little corner of the internet, a space where I could experiment, express, and grow.
+                    That's when my self-learning journey truly began, full of trial and error, late nights, and broken
+                    layouts, but also moments of pure joy when something finally worked. I fell in love with the process
+                    of designing for the web.</p>
+                  <p>What started as a school compromise and a pandemic experiment became a genuine passion. I earned
+                    certifications in Python, Java, and AI/ML, completed a mentorship in Web Development, and learned to
+                    design with Figma. In college, I've built a strong foundation in C++, Data Structures &amp;
+                    Algorithms, and DBMS.</p>
+                  <p>Today, I'm an aspiring Web Developer and UI/UX Designer, blending the creativity I once poured into
+                    dance with the logic and precision of code. Sanaria was just the beginning. I'm here to build
+                    meaningful digital experiences, and I'm just getting started.</p>
+                </div>
+              </div>
+            </section>
+          </div>
+
+  </main>
+
+  <!-- ── FOOTER ─────────────────────────────────────── -->
+  <footer class="footer" id="contact" aria-label="Footer">
+    <div class="footer-left">
+      <div class="footer-logo-wrap" aria-label="GS logo" onclick="window.scrollTo({top:0, behavior:'smooth'})">
+        <img class="gs-circle" src="assets/Logo.png" alt="GS initials" />
+      </div>
+      <div class="footer-text">
+        <h2 class="footer-name">Gautami Sheolikar</h2>
+        <p class="footer-title">Aspiring Web Developer &amp; UI/UX Designer</p>
+      </div>
+    </div>
+    <nav class="socials" aria-label="Social media links">
+      <a href="https://www.linkedin.com/in/gautami-sheolikar-522a88333" target="_blank" rel="noreferrer noopener"
+        aria-label="LinkedIn profile">
+        <img src="assets/icon-linkedin.svg" alt="LinkedIn" />
+      </a>
+      <a href="https://github.com/GautamiSheolikar" target="_blank" rel="noreferrer noopener"
+        aria-label="GitHub profile">
+        <img src="assets/icon-github.svg" alt="GitHub" />
+      </a>
+    </nav>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+
+</html>
